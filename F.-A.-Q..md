@@ -4,7 +4,7 @@ Download the latest build from https://drewol.me/Downloads/Game.zip or the last 
 Unzip the files and run `usc-game.exe` inside the zip.
 
 ## How do I get songs?
-Check out https://www.reddit.com/r/kshootmania/wiki/gettingsongs
+Use the in-game browser or at https://ksm.dev/
 
 ## How do I update to the newest version
 Run `updater.exe` in the game folder
