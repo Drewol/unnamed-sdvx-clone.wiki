@@ -17,3 +17,6 @@ Old skins may be using outdated shaders. Try copying `shaders/laser.fs` and `sha
 
 ## I get an error "cannot open collectiondialog.lua: No such file or directory"
 Old skins may be missing a script file. Try copying `scripts/collectiondialog.lua` from the default skin into the broken skin.
+
+## I get an error "The code execution cannot proceed because VCRUNTIME140_1.dll was not found"
+You need to install a later VC Runtime https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads
