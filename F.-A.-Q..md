@@ -9,6 +9,9 @@ Use the in-game browser or at https://ksm.dev/
 ## How do I update to the newest version
 Run `updater.exe` in the game folder
 
+## I moved my song directory and my collections are gone. How do I get them back?
+Use [this site](https://itszn.github.io/usc_db_tool/index.html) to update the paths of your maps.db before moving to a new directory. (Note this only works if you have not moved your songs yet, always back up your database before making any large changes
+
 ## How do I install and use skins?
 Download the skin you want to use and drop it into the skins directory. Then in-game open the settings screen, open the game dropdown, and change the selected skin dropdown.
 
