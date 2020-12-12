@@ -9,6 +9,9 @@ Use the in-game browser or at https://ksm.dev/
 ## How do I update to the newest version
 Run `updater.exe` in the game folder
 
+## How do I delete a collection
+Use [this site](https://itszn.github.io/usc_db_tool/index.html)
+
 ## I moved my song directory and my collections are gone. How do I get them back?
 Use [this site](https://itszn.github.io/usc_db_tool/index.html) to update the paths of your maps.db before moving to a new directory. (Note this only works if the database is from before you have moved your songs. So always back up your database before making any large changes
 
