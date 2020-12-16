@@ -9,6 +9,9 @@ Check out https://www.reddit.com/r/kshootmania/wiki/gettingsongs, use the in-gam
 ## How do I update to the newest version
 Run `updater.exe` in the game folder
 
+## I am getting an error that says `common.lua: No such file or directory`
+Copy `common.lua` from the scripts folder in the default skin into the scripts directory of your current skin
+
 ## How do I delete a collection
 Use [this site](https://itszn.github.io/usc_db_tool/index.html)
 
