@@ -7,7 +7,7 @@ Unzip the files and run `usc-game.exe` inside the zip.
 Check out https://www.reddit.com/r/kshootmania/wiki/gettingsongs, use the in-game browser, or at https://ksm.dev/
 
 ## How do I update to the newest version
-Run `updater.exe` in the game folder
+Run `updater.exe` in the game folder or (if your skin supports it) select update when prompted on the main menu.
 
 ## Effect sounds seems to play with a delay
 Enable `Pre-render song effects` option under System in the Settings.
