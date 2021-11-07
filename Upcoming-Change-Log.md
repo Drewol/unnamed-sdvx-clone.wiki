@@ -9,7 +9,7 @@
 - Fallback game GUI when skin fails to load
 - Improve delay when opening settings screen
 
-# Develop
+## Develop
 - Slam volume setting
 - Search on downloadscreen / nautica (requires skin support)
 - Better input polling for vsync
